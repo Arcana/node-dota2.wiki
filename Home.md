@@ -11,9 +11,29 @@ Welcome to the node-dota2 wiki!
 
 Our thanks go to `SteamRE` and their wonderful project that makes this project easier / possible to maintain. Parts of the guide below are copied from their guide.
 
-1. Grab a copy of Nethook from https://github.com/SteamRE/SteamKit/tree/master/Resources/NetHook2 You will need to compile it yourself, or rely on this [old pre-compiled version](https://www.mediafire.com/folder/0bkbp0sb0d3lf/nethook2).
+1. Grab a copy of Nethook from https://github.com/SteamRE/SteamKit/tree/master/Resources/NetHook2 You will need to compile it yourself, or rely on their [appveyor](https://ci.appveyor.com/project/SteamRE/steamkit) (refer to using appveyor section below) or this [old pre-compiled version](https://www.mediafire.com/folder/0bkbp0sb0d3lf/nethook2).
 1. Ensure Steam and Dota2 are running. (Additionally, make sure you're prepared for the possibility for Steam to crash. Using NetHook2 isn't an exact science, and sometimes things break.)
 1. Execute the following in an elevated command prompt: `rundll32 "<Path To NetHook2.dll>",Inject`
 1. If all goes well, you should see a console window appear with CCrypto lines, etc. If instead you see a failure message or your Steam process crashes, it's possible that an update to Steam may have broken one of NetHook2's binary signature scans and they will require updating. If you're on the beta branch of Steam, try using the non-beta version and vice versa. Additionally check to see if there's any recent NetHook2 related commits on our steamclient-beta branch. Provided everything successfully injected and hooked, NetHook2 will now begin dumping every message to file. You can locate the dumps in your Steam install, under the nethook directory. The directories are numbered with the unix time that dumping began.
 1. Manually perform the action you wish to use this library for. You should see something like [![nethook dumping](http://i.imgur.com/SmQ666M.png)](http://i.imgur.com/SmQ666M.png)
 1. Execute `rundll32 "<Path To NetHook2.dll>",Eject`. The console window will disappear and NetHook2 will eject itself from the running Steam instance.
+
+# Using Appveyor
+
+Appveyor is a handy site that compiles projects. To grab a compiled Nethook2:
+
+1. Go to the [latest build page](https://ci.appveyor.com/project/SteamRE/steamkit)
+
+[![latest_build](http://i.imgur.com/7xfPhcM.png)](http://i.imgur.com/7xfPhcM.png)
+
+1. Click on the "Configuration: Release"
+
+[![config_release](http://i.imgur.com/4VEnH4b.png)](http://i.imgur.com/4VEnH4b.png)
+
+1. Click on artifacts
+
+[![artifacts](http://i.imgur.com/ouxei0Y.png)](http://i.imgur.com/ouxei0Y.png)
+
+1. Click on the zip
+
+[![the_zip](http://i.imgur.com/T3GJsLm.png)](http://i.imgur.com/T3GJsLm.png)
