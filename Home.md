@@ -37,3 +37,7 @@ Appveyor is a handy site that compiles projects. To grab a compiled Nethook2:
 1. Click on the zip
 
 [![the_zip](http://i.imgur.com/T3GJsLm.png)](http://i.imgur.com/T3GJsLm.png)
+
+# Dealing with integers split between low and high values
+
+You may encounter instances where the returned value arrives in the form of ["low":"12321312312,"high":"12312412414","signed":true]. [Refer to this issue for instructions on dealing with them.](https://github.com/RJacksonm1/node-dota2/issues/263)
