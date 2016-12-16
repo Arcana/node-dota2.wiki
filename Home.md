@@ -23,19 +23,12 @@ Our thanks go to `SteamRE` and their wonderful project that makes this project e
 Appveyor is a handy site that compiles projects. To grab a compiled Nethook2:
 
 1. Go to the [latest build page](https://ci.appveyor.com/project/SteamRE/steamkit)
-
 [![latest_build](http://i.imgur.com/7xfPhcM.png)](http://i.imgur.com/7xfPhcM.png)
-
 1. Click on the "Configuration: Release"
-
 [![config_release](http://i.imgur.com/4VEnH4b.png)](http://i.imgur.com/4VEnH4b.png)
-
 1. Click on artifacts
-
 [![artifacts](http://i.imgur.com/ouxei0Y.png)](http://i.imgur.com/ouxei0Y.png)
-
 1. Click on the zip
-
 [![the_zip](http://i.imgur.com/T3GJsLm.png)](http://i.imgur.com/T3GJsLm.png)
 
 # Dealing with integers split between low and high values
